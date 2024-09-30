@@ -38,4 +38,4 @@ We request X additional repositories for application Y and Z.
 @kjkuhn
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Final Project Schedule Page](https://github.com/users/kjkuhn/projects/2/views/1)
