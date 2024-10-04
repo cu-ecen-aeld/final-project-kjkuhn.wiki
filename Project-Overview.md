@@ -37,4 +37,4 @@ Right now only one single repo is planned
 @kjkuhn
 
 # Schedule Page
-[Final Project Schedule Page](https://github.com/users/kjkuhn/projects/2/views/1)
+[Final Project Schedule Page](https://github.com/users/kjkuhn/projects/2/views/3)
