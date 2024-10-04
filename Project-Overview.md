@@ -1,4 +1,6 @@
 # Overview
+![image](https://github.com/user-attachments/assets/72674fc2-aa12-44e3-a06f-dc44ad700c4a)
+
 This project will develop a wildlife monitoring application for the STM32MP1 platform. The application will be triggered by a motion sensor, capturing a photo when motion is detected.  An AI model will then analyze the image to identify the presence of wildlife animals. The results of the analysis will be made accessible to users through a web application interface. This system provides a low-power, automated solution for remote wildlife monitoring.
 
 # Target Build System
