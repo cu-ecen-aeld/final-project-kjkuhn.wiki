@@ -1,15 +1,16 @@
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+This project will develop a wildlife monitoring application for the STM32MP1 platform. The application will be triggered by a motion sensor, capturing a photo when motion is detected.  An AI model will then analyze the image to identify the presence of wildlife animals. The results of the analysis will be made accessible to users through a web application interface. This system provides a low-power, automated solution for remote wildlife monitoring.
 
 # Target Build System
 The target build system is yocto
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+The target platform is the stm32mp1-platform. It comes with the required yocto layers provided by st:
+- https://github.com/STMicroelectronics/meta-st-stm32mp.git
+- https://github.com/STMicroelectronics/meta-st-openstlinux.git
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments
+TBD, unclear yet
 
 # Previously Discussed Content
 Within this project, the following previously discussed topics will be covered:
@@ -28,11 +29,9 @@ Within this project, the following previously discussed topics will be covered:
 TBD
 
 # Source Code Organization
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot or Yocto Repository will be hosted at https://github.com/kjkuhn/aesd-final-project-assignment-kjkuhn
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Right now only one single repo is planned
 
 # Group Overview
 @kjkuhn
